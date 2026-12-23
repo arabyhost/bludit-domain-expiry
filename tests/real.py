@@ -14,10 +14,10 @@ for _ in range(3):  # Other people's servers: one that does not answer is asked 
     time.sleep(5)
 ok('real dates', all(re.search(re.escape(n) + r' 20\d\d-\d\d-\d\d days left: \d+ 20\d\d-\d\d-\d\d days left: \d+', page) for n in ('arabyhost.com', 'www.bludit.com', 'bbc.co.uk')), page)
 ok('an expired certificate is read', re.search(r'expired.badssl.com .{0,60}days since: \d+', page), page)
-admin.configure(PLUGIN, addresses='www.bludit.com www.python.org docs.github.com', email='you@example.com', days='30, 14, 7, 1', certificateDays='7, 1')
+admin.configure(PLUGIN, addresses='www.bludit.com\nwww.python.org\ndocs.github.com', email='you@example.com', days='30, 14, 7, 1', certificateDays='7, 1')
 
 with sync_playwright() as p:
-    tab = p.chromium.launch().new_page(viewport={'width': 1280, 'height': 900}, device_scale_factor=1.5)
+    tab = p.chromium.launch().new_page(viewport={'width': 1200, 'height': 900}, device_scale_factor=1.5)
     errors = []
     tab.on('pageerror', lambda e: errors.append(str(e)))
     tab.goto(base + '/admin/')
