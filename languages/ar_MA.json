@@ -1,0 +1,33 @@
+{
+	"plugin-data": {
+		"name": "انتهاء الدومين",
+		"description": "يعرض موعد انتهاء دومين موقعك وشهادة SSL، ويرسل إليك بريدًا قبل انتهائهما."
+	},
+	"domain-expiry-address": "العنوان",
+	"domain-expiry-domain": "الدومين",
+	"domain-expiry-certificate": "شهادة SSL",
+	"domain-expiry-today": "اليوم",
+	"domain-expiry-days-left": "الأيام الباقية: %s",
+	"domain-expiry-days-since": "الأيام التي مرت: %s",
+	"domain-expiry-note-waiting": "لم يُقرأ بعد",
+	"domain-expiry-note-unpublished": "السجل لا ينشر هذا التاريخ",
+	"domain-expiry-note-unknown": "لا يوجد دومين بهذا الاسم",
+	"domain-expiry-note-unreachable": "السجل لم يرد",
+	"domain-expiry-note-none": "تعذرت قراءة الشهادة",
+	"domain-expiry-nothing": "لا يوجد عنوان للمتابعة. اكتب عنوانًا بالأسفل، مثل example.com.",
+	"domain-expiry-no-curl": "تحتاج هذه الإضافة إلى امتداد cURL في PHP، وتستطيع شركة الاستضافة تفعيله.",
+	"domain-expiry-mail-intro": "هذه التواريخ قريبة:",
+	"domain-expiry-mail-advice": "جدّد الدومين لدى الشركة التي اشتريته منها. أما الشهادة فتجددها شركة الاستضافة أو البرنامج الذي أصدرها.",
+	"domain-expiry-mail-domain": "الدومين %s ينتهي قريبًا، %s (%s)",
+	"domain-expiry-mail-domain-over": "الدومين %s انتهى، %s (%s)",
+	"domain-expiry-mail-certificate": "شهادة SSL لعنوان %s تنتهي قريبًا، %s (%s)",
+	"domain-expiry-mail-certificate-over": "شهادة SSL لعنوان %s انتهت، %s (%s)",
+	"domain-expiry-addresses": "العناوين",
+	"domain-expiry-addresses-help": "عنوان في كل سطر. اتركها فارغة لمتابعة هذا الموقع. حفظ الإعدادات يقرأ كل التواريخ من جديد.",
+	"domain-expiry-email": "البريد",
+	"domain-expiry-email-help": "البريد الذي نكتب إليه قبل الموعد. اتركه فارغًا إن كنت لا تريد رسائل.",
+	"domain-expiry-days": "الأيام قبل انتهاء الدومين",
+	"domain-expiry-days-help": "تصلك رسالة واحدة في كل يوم من هذه الأيام.",
+	"domain-expiry-certificate-days": "الأيام قبل انتهاء الشهادة",
+	"domain-expiry-certificate-days-help": "أغلب الشهادات تتجدد تلقائيًا قبل شهر تقريبًا، فالرقم الكبير هنا يقلقك بلا سبب."
+}

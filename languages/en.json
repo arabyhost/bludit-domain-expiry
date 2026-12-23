@@ -1,0 +1,33 @@
+{
+	"plugin-data": {
+		"name": "Domain Expiry",
+		"description": "Shows when the domain and the SSL certificate of your site expire, and emails you before they do."
+	},
+	"domain-expiry-address": "Address",
+	"domain-expiry-domain": "Domain",
+	"domain-expiry-certificate": "SSL certificate",
+	"domain-expiry-today": "today",
+	"domain-expiry-days-left": "days left: %s",
+	"domain-expiry-days-since": "days since: %s",
+	"domain-expiry-note-waiting": "not read yet",
+	"domain-expiry-note-unpublished": "the registry does not publish the date",
+	"domain-expiry-note-unknown": "no such domain",
+	"domain-expiry-note-unreachable": "the registry did not answer",
+	"domain-expiry-note-none": "no certificate could be read",
+	"domain-expiry-nothing": "There is no address to watch. Write one below, such as example.com.",
+	"domain-expiry-no-curl": "This plugin needs the cURL extension of PHP. Your web host can turn it on.",
+	"domain-expiry-mail-intro": "These dates are close:",
+	"domain-expiry-mail-advice": "Renew a domain at the company you bought it from. A certificate is renewed by your web host, or by the program that issued it.",
+	"domain-expiry-mail-domain": "The domain %s expires soon, %s (%s)",
+	"domain-expiry-mail-domain-over": "The domain %s has expired, %s (%s)",
+	"domain-expiry-mail-certificate": "The SSL certificate of %s expires soon, %s (%s)",
+	"domain-expiry-mail-certificate-over": "The SSL certificate of %s has expired, %s (%s)",
+	"domain-expiry-addresses": "Addresses to watch",
+	"domain-expiry-addresses-help": "One in each line. Leave it empty to watch this site. Saving reads every date again.",
+	"domain-expiry-email": "Email",
+	"domain-expiry-email-help": "Where to write before a date. Leave it empty for no emails.",
+	"domain-expiry-days": "Days before a domain expires",
+	"domain-expiry-days-help": "You get one email on each of these days.",
+	"domain-expiry-certificate-days": "Days before a certificate expires",
+	"domain-expiry-certificate-days-help": "Most certificates renew by themselves about a month before, so a large number here would worry you for nothing."
+}

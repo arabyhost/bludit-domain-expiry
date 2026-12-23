@@ -1,0 +1,33 @@
+{
+	"plugin-data": {
+		"name": "Vencimiento del dominio",
+		"description": "Muestra cuándo vencen el dominio y el certificado SSL de su sitio, y le escribe antes."
+	},
+	"domain-expiry-address": "Dirección",
+	"domain-expiry-domain": "Dominio",
+	"domain-expiry-certificate": "Certificado SSL",
+	"domain-expiry-today": "hoy",
+	"domain-expiry-days-left": "días restantes: %s",
+	"domain-expiry-days-since": "días transcurridos: %s",
+	"domain-expiry-note-waiting": "aún sin leer",
+	"domain-expiry-note-unpublished": "el registro no publica la fecha",
+	"domain-expiry-note-unknown": "no existe ese dominio",
+	"domain-expiry-note-unreachable": "el registro no respondió",
+	"domain-expiry-note-none": "no se pudo leer ningún certificado",
+	"domain-expiry-nothing": "No hay ninguna dirección que vigilar. Escriba una abajo, por ejemplo example.com.",
+	"domain-expiry-no-curl": "Este plugin necesita la extensión cURL de PHP. Su proveedor de hosting puede activarla.",
+	"domain-expiry-mail-intro": "Estas fechas están cerca:",
+	"domain-expiry-mail-advice": "Renueve un dominio en la empresa donde lo compró. El certificado lo renueva su proveedor de hosting o el programa que lo emitió.",
+	"domain-expiry-mail-domain": "El dominio %s vence pronto, %s (%s)",
+	"domain-expiry-mail-domain-over": "El dominio %s ha vencido, %s (%s)",
+	"domain-expiry-mail-certificate": "El certificado SSL de %s vence pronto, %s (%s)",
+	"domain-expiry-mail-certificate-over": "El certificado SSL de %s ha vencido, %s (%s)",
+	"domain-expiry-addresses": "Direcciones que vigilar",
+	"domain-expiry-addresses-help": "Una por línea. Déjelo vacío para vigilar este sitio. Al guardar se leen de nuevo todas las fechas.",
+	"domain-expiry-email": "Correo electrónico",
+	"domain-expiry-email-help": "Adónde escribir antes de una fecha. Déjelo vacío para no recibir correos.",
+	"domain-expiry-days": "Días antes de que venza un dominio",
+	"domain-expiry-days-help": "Recibirá un correo en cada uno de estos días.",
+	"domain-expiry-certificate-days": "Días antes de que venza un certificado",
+	"domain-expiry-certificate-days-help": "La mayoría de los certificados se renuevan solos un mes antes, así que un número grande le preocuparía sin motivo."
+}

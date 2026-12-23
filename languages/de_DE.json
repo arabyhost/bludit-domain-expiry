@@ -1,0 +1,33 @@
+{
+	"plugin-data": {
+		"name": "Domain-Ablauf",
+		"description": "Zeigt, wann die Domain und das SSL-Zertifikat Ihrer Website ablaufen, und schreibt Ihnen vorher eine E-Mail."
+	},
+	"domain-expiry-address": "Adresse",
+	"domain-expiry-domain": "Domain",
+	"domain-expiry-certificate": "SSL-Zertifikat",
+	"domain-expiry-today": "heute",
+	"domain-expiry-days-left": "verbleibende Tage: %s",
+	"domain-expiry-days-since": "Tage seither: %s",
+	"domain-expiry-note-waiting": "noch nicht gelesen",
+	"domain-expiry-note-unpublished": "die Registry veröffentlicht das Datum nicht",
+	"domain-expiry-note-unknown": "keine solche Domain",
+	"domain-expiry-note-unreachable": "die Registry hat nicht geantwortet",
+	"domain-expiry-note-none": "kein Zertifikat lesbar",
+	"domain-expiry-nothing": "Es gibt keine Adresse zu beobachten. Tragen Sie unten eine ein, zum Beispiel example.com.",
+	"domain-expiry-no-curl": "Dieses Plugin braucht die PHP-Erweiterung cURL. Ihr Webhoster kann sie einschalten.",
+	"domain-expiry-mail-intro": "Diese Termine stehen bevor:",
+	"domain-expiry-mail-advice": "Verlängern Sie eine Domain bei der Firma, bei der Sie sie gekauft haben. Ein Zertifikat erneuert Ihr Webhoster oder das Programm, das es ausgestellt hat.",
+	"domain-expiry-mail-domain": "Die Domain %s läuft bald ab, %s (%s)",
+	"domain-expiry-mail-domain-over": "Die Domain %s ist abgelaufen, %s (%s)",
+	"domain-expiry-mail-certificate": "Das SSL-Zertifikat von %s läuft bald ab, %s (%s)",
+	"domain-expiry-mail-certificate-over": "Das SSL-Zertifikat von %s ist abgelaufen, %s (%s)",
+	"domain-expiry-addresses": "Zu beobachtende Adressen",
+	"domain-expiry-addresses-help": "Eine pro Zeile. Leer lassen, um diese Website zu beobachten. Beim Speichern werden alle Daten neu gelesen.",
+	"domain-expiry-email": "E-Mail",
+	"domain-expiry-email-help": "Wohin vor einem Termin geschrieben wird. Leer lassen für keine E-Mails.",
+	"domain-expiry-days": "Tage vor Ablauf einer Domain",
+	"domain-expiry-days-help": "An jedem dieser Tage bekommen Sie eine E-Mail.",
+	"domain-expiry-certificate-days": "Tage vor Ablauf eines Zertifikats",
+	"domain-expiry-certificate-days-help": "Die meisten Zertifikate erneuern sich etwa einen Monat vorher von selbst; eine große Zahl würde Sie grundlos beunruhigen."
+}

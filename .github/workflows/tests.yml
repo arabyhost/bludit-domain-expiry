@@ -1,0 +1,49 @@
+name: Tests
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  bludit:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { bludit: 3.16.2, php: '7.4' }
+          - { bludit: 3.22.0, php: '8.0' }
+          - { bludit: 3.22.0, php: '8.5' }
+          # The coming version 4, as it is today.
+          - { bludit: 8225c47fe40fcba79e782a389db235d3616e13c5, php: '8.4' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: plugin }
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: '${{ matrix.php }}', coverage: none, tools: none, extensions: 'mbstring, json, gd, dom, curl, intl, openssl' }
+      - name: Install Bludit
+        run: |
+          find plugin -name '*.php' -print0 | xargs -0 -n1 php -l
+          command -v nginx > /dev/null || sudo apt-get install -y -q nginx-light > /dev/null
+          ls /usr/sbin/php-fpm${{ matrix.php }} || sudo apt-get install -y -q php${{ matrix.php }}-fpm > /dev/null
+          curl -sSL https://github.com/bludit/bludit/archive/${{ matrix.bludit }}.tar.gz | tar -xz
+          mv bludit-* site
+          mkdir site/bl-plugins/domain-expiry
+          git -C plugin archive HEAD | tar -x -C site/bl-plugins/domain-expiry
+          ! ls -a site/bl-plugins/domain-expiry | grep -E '^(tests|\.git.*)$'
+          cp -r site real
+          pip install -q playwright && playwright install --with-deps chromium > /dev/null
+      - name: Every behaviour, with a stand-in for the registry
+        run: |
+          python3 plugin/tests/fake.py &
+          DOMAIN_EXPIRY_REGISTRIES=http://127.0.0.1:8099/dns.json bash plugin/tests/serve.sh site ${{ matrix.php }} 8001
+          python3 plugin/tests/test.py http://127.0.0.1:8001 site || { tail -30 php.log; tail -c 3000 site/bl-content/*.log; exit 1; }
+      - name: The real registries
+        run: |
+          pkill php-fpm; pkill nginx; sleep 2; mkdir pictures
+          bash plugin/tests/serve.sh real ${{ matrix.php }} 8002
+          python3 plugin/tests/real.py http://127.0.0.1:8002 pictures
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'pictures-${{ matrix.bludit }}-${{ matrix.php }}', path: pictures }

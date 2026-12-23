@@ -1,0 +1,33 @@
+{
+	"plugin-data": {
+		"name": "Expiration du domaine",
+		"description": "Affiche quand le domaine et le certificat SSL de votre site expirent, et vous écrit avant."
+	},
+	"domain-expiry-address": "Adresse",
+	"domain-expiry-domain": "Domaine",
+	"domain-expiry-certificate": "Certificat SSL",
+	"domain-expiry-today": "aujourd'hui",
+	"domain-expiry-days-left": "jours restants : %s",
+	"domain-expiry-days-since": "jours écoulés : %s",
+	"domain-expiry-note-waiting": "pas encore lu",
+	"domain-expiry-note-unpublished": "le registre ne publie pas cette date",
+	"domain-expiry-note-unknown": "aucun domaine de ce nom",
+	"domain-expiry-note-unreachable": "le registre n'a pas répondu",
+	"domain-expiry-note-none": "aucun certificat n'a pu être lu",
+	"domain-expiry-nothing": "Aucune adresse à surveiller. Écrivez-en une ci-dessous, par exemple example.com.",
+	"domain-expiry-no-curl": "Cette extension a besoin de l'extension cURL de PHP. Votre hébergeur peut l'activer.",
+	"domain-expiry-mail-intro": "Ces dates approchent :",
+	"domain-expiry-mail-advice": "Renouvelez un domaine auprès de la société où vous l'avez acheté. Un certificat est renouvelé par votre hébergeur ou par le programme qui l'a émis.",
+	"domain-expiry-mail-domain": "Le domaine %s expire bientôt, %s (%s)",
+	"domain-expiry-mail-domain-over": "Le domaine %s a expiré, %s (%s)",
+	"domain-expiry-mail-certificate": "Le certificat SSL de %s expire bientôt, %s (%s)",
+	"domain-expiry-mail-certificate-over": "Le certificat SSL de %s a expiré, %s (%s)",
+	"domain-expiry-addresses": "Adresses à surveiller",
+	"domain-expiry-addresses-help": "Une par ligne. Laissez vide pour surveiller ce site. L'enregistrement relit toutes les dates.",
+	"domain-expiry-email": "E-mail",
+	"domain-expiry-email-help": "Où écrire avant une date. Laissez vide pour ne recevoir aucun e-mail.",
+	"domain-expiry-days": "Jours avant l'expiration d'un domaine",
+	"domain-expiry-days-help": "Vous recevez un e-mail à chacun de ces jours.",
+	"domain-expiry-certificate-days": "Jours avant l'expiration d'un certificat",
+	"domain-expiry-certificate-days-help": "La plupart des certificats se renouvellent seuls environ un mois avant : un grand nombre vous inquiéterait pour rien."
+}

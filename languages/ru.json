@@ -1,0 +1,33 @@
+{
+	"plugin-data": {
+		"name": "Срок действия домена",
+		"description": "Показывает, когда истекают домен и SSL-сертификат вашего сайта, и заранее присылает письмо."
+	},
+	"domain-expiry-address": "Адрес",
+	"domain-expiry-domain": "Домен",
+	"domain-expiry-certificate": "SSL-сертификат",
+	"domain-expiry-today": "сегодня",
+	"domain-expiry-days-left": "осталось дней: %s",
+	"domain-expiry-days-since": "прошло дней: %s",
+	"domain-expiry-note-waiting": "ещё не прочитано",
+	"domain-expiry-note-unpublished": "реестр не публикует дату",
+	"domain-expiry-note-unknown": "такого домена нет",
+	"domain-expiry-note-unreachable": "реестр не ответил",
+	"domain-expiry-note-none": "не удалось прочитать сертификат",
+	"domain-expiry-nothing": "Нет адреса для наблюдения. Укажите его ниже, например example.com.",
+	"domain-expiry-no-curl": "Плагину нужно расширение PHP cURL. Его может включить ваш хостинг-провайдер.",
+	"domain-expiry-mail-intro": "Приближаются сроки:",
+	"domain-expiry-mail-advice": "Домен продлевается в той компании, где он куплен. Сертификат обновляет хостинг-провайдер или программа, которая его выпустила.",
+	"domain-expiry-mail-domain": "Домен %s скоро истекает, %s (%s)",
+	"domain-expiry-mail-domain-over": "Срок домена %s истёк, %s (%s)",
+	"domain-expiry-mail-certificate": "SSL-сертификат для %s скоро истекает, %s (%s)",
+	"domain-expiry-mail-certificate-over": "SSL-сертификат для %s истёк, %s (%s)",
+	"domain-expiry-addresses": "Адреса для наблюдения",
+	"domain-expiry-addresses-help": "По одному в строке. Оставьте пустым, чтобы наблюдать за этим сайтом. При сохранении все даты читаются заново.",
+	"domain-expiry-email": "Эл. почта",
+	"domain-expiry-email-help": "Куда писать заранее. Оставьте пустым, чтобы не получать писем.",
+	"domain-expiry-days": "За сколько дней до окончания домена",
+	"domain-expiry-days-help": "В каждый из этих дней приходит одно письмо.",
+	"domain-expiry-certificate-days": "За сколько дней до окончания сертификата",
+	"domain-expiry-certificate-days-help": "Большинство сертификатов обновляются сами примерно за месяц, поэтому большое число будет тревожить зря."
+}

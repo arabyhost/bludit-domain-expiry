@@ -1,0 +1,21 @@
+name: Release
+
+on:
+  push:
+    tags: ['*.*.*']
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: One folder, ready for bl-plugins
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          grep -q "\"version\": \"$GITHUB_REF_NAME\"" metadata.json
+          git archive --format=zip --prefix=domain-expiry/ -o domain-expiry.zip HEAD
+          sed -n "/^## $GITHUB_REF_NAME/,/^## /p" CHANGELOG.md | sed '/^## /d' > notes.md
+          gh release create "$GITHUB_REF_NAME" domain-expiry.zip --title "$GITHUB_REF_NAME" --notes-file notes.md
