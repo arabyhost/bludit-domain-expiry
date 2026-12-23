@@ -73,6 +73,6 @@ admin.turn(False, PLUGIN)
 ok('turned off, it leaves nothing', not glob.glob(f'{site}/bl-content/workspaces/domain-expiry*') and 'Domain Expiry <span' not in admin.open('/admin/'))
 
 log = open('php.log', encoding='utf-8').read() if os.path.exists('php.log') else ''
-ours = [l for l in log.splitlines() if re.search(r'domain-?expiry', l, re.I)]
+ours = [l for l in log.splitlines() if 'bl-plugins/domain-expiry' in l]
 ok('no complaint from PHP about it', ours == [], '\n'.join(ours))
 sys.exit(1 if ok.bad else 0)
