@@ -16,7 +16,8 @@ class Registry(http.server.BaseHTTPRequestHandler):
                 left = int(open('days-' + name).read())
             except OSError:
                 left = DAYS[name]
-            when = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(time.time() + left * 86400 + 3600))
+            # The last second of a day, so that the same day always gives the same answer, as a real registry does.
+            when = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime((time.time() // 86400 + left + 1) * 86400 - 1))
             code, body = 200, {'objectClassName': 'domain', 'events': [{'eventAction': 'registration', 'eventDate': '2007-10-09T18:20:50Z'}, {'eventAction': 'expiration', 'eventDate': when}]}
         elif name in ('nodate.com', 'co.uk'):
             code, body = 200, {'objectClassName': 'domain', 'events': []}
