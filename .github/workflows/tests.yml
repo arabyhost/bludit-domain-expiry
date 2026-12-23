@@ -8,6 +8,7 @@ permissions:
 jobs:
   bludit:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     strategy:
       fail-fast: false
       matrix:
@@ -27,7 +28,7 @@ jobs:
           find plugin -name '*.php' -print0 | xargs -0 -n1 php -l
           command -v nginx > /dev/null || sudo apt-get install -y -q nginx-light > /dev/null
           ls /usr/sbin/php-fpm${{ matrix.php }} || sudo apt-get install -y -q php${{ matrix.php }}-fpm > /dev/null
-          curl -sSL https://github.com/bludit/bludit/archive/${{ matrix.bludit }}.tar.gz | tar -xz
+          curl -sSL --retry 3 --max-time 90 https://github.com/bludit/bludit/archive/${{ matrix.bludit }}.tar.gz | tar -xz
           mv bludit-* site
           mkdir site/bl-plugins/domain-expiry
           git -C plugin archive HEAD | tar -x -C site/bl-plugins/domain-expiry
